@@ -1,0 +1,16 @@
+Package: rsomersd
+Type: Package
+Title: Somers' D
+Version: 0.0.1
+Authors@R: c( person(given = 'David C', family = 'Muller', email = 'david.muller@imperial.ac.uk', role = c('aut','cre')) )
+Maintainer: David C Muller <david.muller@imperial.ac.uk>
+Description: R implementation of Roger Newson's Stata/Mata 'somersd'. For details of the methods see the original paper: https://doi.org10.1177/1536867X0600600302
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: Rcpp
+LinkingTo: Rcpp
+SystemRequirements: C++11
+RoxygenNote: 7.3.3
